@@ -4,13 +4,13 @@
 
 <p align="center">
   <strong>OffSec, Purple Team &amp; Vulnerability Research</strong><br>
-  TryHackMe PT1-certified penetration tester &middot; Active Directory attack paths, IoT firmware RE, exposure tooling, and exploit analysis. Built by <code>yeezy08</code> / <code>cyeezy08</code>.
+  TryHackMe PT1-certified penetration tester &middot; Bugcrowd HoF (LaunchDarkly, Moovit) &middot; Active Directory attack paths, IoT firmware RE, exposure tooling, and exploit analysis. Built by <code>yeezy08</code> / <code>cyeezy08</code>.
 </p>
 
 <p align="center">
   <a href="https://leviathanx.org">leviathanx.org</a> &middot;
   <a href="https://bugcrowd.com/h/cyeezy08">Bugcrowd</a> &middot;
-  <a href="https://orcid.org/0009-0008-6789-5538">ORCID</a> &middot;
+  <a href="https://orcid.org/0009-0006-1774-0074">ORCID</a> &middot;
   <a href="https://github.com/LeviathanX-Project-01">LeviathanX Org</a> &middot;
   <a href="https://pkg.go.dev/github.com/cyeezy08/HostageLVX">pkg.go.dev</a> &middot;
   <a href="https://x.com/LeviathanXCDN">@LeviathanXCDN</a> &middot;
