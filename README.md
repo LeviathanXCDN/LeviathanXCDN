@@ -1,26 +1,29 @@
-# Leviathan X (`yeezy08`)
+<p align="center">
+  <img src="assets/logo.jpg" alt="LEVIATHAN X" width="420">
+</p>
 
-Independent security researcher and systems builder focused on Active Directory security posture, IoT firmware reverse engineering, vulnerability research, and defensive threat-intelligence tooling.
+<p align="center">
+  <strong>OffSec, Purple Team &amp; Vulnerability Research</strong><br>
+  Active Directory privilege paths, IoT firmware RE, exposure tooling, and exploit analysis. Built by <code>yeezy08</code>.
+</p>
 
-- Website: [leviathanx.org](https://leviathanx.org)
-- ORCID: [0009-0008-6789-5538](https://orcid.org/0009-0008-6789-5538)
-- Verified Org: [LeviathanX-Project-01](https://github.com/LeviathanX-Project-01)
-- Contact / Security: `security@leviathanx.org` | `admin@leviathanx.org`
-- X: [@LeviathanXCDN](https://x.com/LeviathanXCDN)
+<p align="center">
+  <a href="https://leviathanx.org">leviathanx.org</a> &middot;
+  <a href="https://orcid.org/0009-0008-6789-5538">ORCID 0009-0008-6789-5538</a> &middot;
+  <a href="https://github.com/LeviathanX-Project-01">Verified Org</a> &middot;
+  <a href="https://x.com/LeviathanXCDN">@LeviathanXCDN</a> &middot;
+  <code>security@leviathanx.org</code>
+</p>
 
-## Selected Public Work
+---
 
-| Project | Stack | What it does |
+### Public Tools & Research
+
+| Repo | Stack | Summary |
 | --- | --- | --- |
-| [Tier0 (`tier0-drift`)](https://github.com/LeviathanXCDN/Tier0) | Go (stdlib, `CGO_ENABLED=0`) | Offline Active Directory Tier-0 ACL, binary `nTSecurityDescriptor` DACL diffing, privilege-path graphing, and transient Windows Security event correlation. |
-| [Exploits-Released-Under-Failed-MITRE](https://github.com/LeviathanXCDN/Exploits-Released-Under-Failed-MITRE) | Python / Markdown | Public, evidence-separated vulnerability research logs for disclosures that received incomplete, delayed, or rejected CVE/MITRE treatment (includes WordPress Core 7.1.5 / `GHSA-pmp8-6cv8-q323` source-diff analysis). |
-| [leviathan-x-toolkit](https://github.com/LeviathanXCDN/leviathan-x-toolkit) | Go | Terminal TUI and CLI for exposure lookups, technology evidence, CISA KEV feeds, and authorized DNS/TLS diagnostics. |
-| [LeviathanXMCP](https://github.com/LeviathanXCDN/LeviathanXMCP) | MCP / HTTP | Read-only Model Context Protocol server for defensive threat intelligence, CISA KEV/CVE lookups, and passive OSINT. |
-| [LLM-bullshit](https://github.com/LeviathanXCDN/LLM-bullshit) | Python | Reproducible local benchmark harness measuring whether LLM security-review agents produce real, independently verified findings. |
-| [homebrew-tap](https://github.com/LeviathanXCDN/homebrew-tap) | Ruby | Official Homebrew tap for Leviathan tooling. |
-
-## Research Principles
-
-- Evidence first: separate confirmed facts, source diffs, and lab reproduction from speculation.
-- Authorized testing only: live checks require explicit scope; offline firmware and source analysis by default.
-- Zero unnecessary bloat: static binaries, stdlib-first tooling, and local-first workflows.
+| [**Tier0 (`tier0-drift`)**](https://github.com/LeviathanXCDN/Tier0) | Go (`CGO_ENABLED=0`) | Offline Active Directory Tier-0 ACL, binary `nTSecurityDescriptor` DACL diffing, privilege-path graphing, and transient Windows Security event correlation for red/purple assessments and retests. |
+| [**Exploits-Released-Under-Failed-MITRE**](https://github.com/LeviathanXCDN/Exploits-Released-Under-Failed-MITRE) | Python / Markdown | Vulnerability writeups, source diffs, and lab PoC logs for bugs that stalled or got dropped in CVE/MITRE review (includes WordPress Core 7.1.5 / `GHSA-pmp8-6cv8-q323`). |
+| [**leviathan-x-toolkit**](https://github.com/LeviathanXCDN/leviathan-x-toolkit) | Go | Terminal workspace and CLI for exposure lookups, CISA KEV feeds, tech fingerprinting, and DNS/TLS diagnostics. |
+| [**LLM-bullshit**](https://github.com/LeviathanXCDN/LLM-bullshit) | Python | Local benchmark harness testing whether AI security-review agents actually find real, reproducible bugs or just hallucinate. |
+| [**LeviathanXMCP**](https://github.com/LeviathanXCDN/LeviathanXMCP) | MCP / HTTP | Remote MCP server for threat intel, CISA KEV/CVE, and passive OSINT (currently migrating off VPS to edge). |
+| [**homebrew-tap**](https://github.com/LeviathanXCDN/homebrew-tap) | Ruby | Official Homebrew tap for Leviathan OffSec tooling. |
